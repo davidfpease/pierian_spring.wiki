@@ -1,0 +1,21 @@
+* `/`
+  * Splash
+    * LoginSessionForm 
+    * SignUpForm
+* `/dashboard`
+  * ClassesComponent
+    * ClassIndexItem
+    * NewClassForm
+  * DeckIndex
+    * DeckIndexItem
+    * NewDeckForm
+  * UserProfileComponent
+* `/study/decks/:deckId`
+  * CardComponent
+  * MasteryComponent
+* `/decks/:deckId`
+  * AddCardsForm 
+* `/subjects/:subject`
+  * SearchForm
+  * SubjectsIndex
+    * SubjectsIndexItem
