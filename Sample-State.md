@@ -82,6 +82,9 @@
     login: ["Incorrect username/password."],
     classForm: ["Name cannot be blank"]
   },
-  session: {currentUserId: 2}
+  session: {currentUserId: 2},
+  ui: {
+    modal: //defaults to null, will be set to a string representing which component to show
+  }
 }
 ``` 
