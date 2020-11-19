@@ -17,7 +17,7 @@
 * `DELETE /api/classes/:id` - remove a class
 * `PATCH /api/classes/:id` - edit class
 ### decks
-* `GET /api/classes/:class_id/decks` - returns relevant decks filtered by class_id
+* `GET /api/decks` - returns relevant decks
 * `POST /api/classes/:class_id` - create new deck
 * `DELETE /api/decks/:id` - remove a deck
 * `PATCH /api/decks/:id` - edit deck
