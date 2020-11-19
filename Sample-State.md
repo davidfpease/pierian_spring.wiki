@@ -16,20 +16,6 @@
         last_name: "Yahoo"
       }
     },
-    classes: {
-      1: {
-        id: 1,
-        creatorId: 2,
-        title: "French verbs",
-        deckIds: [12,34,35,37,38,455]
-      },
-      22: {
-        id: 22,
-        creatorId: 1,
-        title: "US History",
-        deckIds: [99,100,101,102,103,104,105]
-      }
-    },
     decks: {
       34: {
         id: 34,
