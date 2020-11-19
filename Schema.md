@@ -26,13 +26,24 @@
 | column name  | data type | details               |
 |--------------|:---------:|-----------------------|
 | `id`           | integer   | not null, primary key |
-| `class_id`      | integer   | not null, indexed, foreign key            |
 | `title`        | string    | not null              |
 | `objective`    | string    |                       |
 | `created_at`   | datetime  | not null              |
 | `updated_at`   | datetime  | not null              |
 
 * `class_id` references `classes`
+
+## `categories`
+| column name  | data type | details               |
+|--------------|:---------:|-----------------------|
+| `id`           | integer   | not null, primary key |
+| `category`     | string    | not null,             |
+| `deck_id`      | integer   | not null              |
+| `created_at`   | datetime  | not null              |
+| `updated_at`   | datetime  | not null              |
+
+* `deck_id` references `decks`
+* `deck_id`+`category` unique
 
 ## `cards`
 | column name   | data type | details               |
