@@ -31,7 +31,6 @@
 | `created_at`   | datetime  | not null              |
 | `updated_at`   | datetime  | not null              |
 
-* `class_id` references `classes`
 
 ## `categories`
 | column name  | data type | details               |
