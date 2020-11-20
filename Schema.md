@@ -10,27 +10,17 @@
 | `created_at`      | datetime  | not null              |
 | `updated_at`      | datetime  | not null              |
 
-
-## `classes`
-| column name | data type | details               |
-|-------------|:---------:|-----------------------|
-| `id`          | integer   | not null, primary key |
-| `creator_id`  | integer   | not null, indexed, foreign key              |
-| `title`       | string    | not null              |
-| `created_at`  | datetime  | not null              |
-| `updated_at`  | datetime  | not null              |
-
-* `creator_id` references `users`
-
 ## `decks`
 | column name  | data type | details               |
 |--------------|:---------:|-----------------------|
 | `id`           | integer   | not null, primary key |
 | `title`        | string    | not null              |
 | `objective`    | string    |                       |
+| `creator_id`   | integer   | not null, indexed, foreign key              |
 | `created_at`   | datetime  | not null              |
 | `updated_at`   | datetime  | not null              |
 
+* `creator_id` references `users`
 
 ## `categories`
 | column name  | data type | details               |
